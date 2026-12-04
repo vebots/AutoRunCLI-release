@@ -57,7 +57,7 @@ Specify the adapter name of the **Lawicel CAN-USB** device.
 Example:
 
 ```json
-"CAN": "CANUSB1"
+"LawicelCANUSB": "LW7662TD"
 ```
 
 ## AutoRunUI Configuration
