@@ -1,5 +1,7 @@
 # AutoRunCLI-release
 
+[日本語版はこちら](README.ja.md)
+
 AutoRunCLI is a Windows application for controlling the vehicle and communicating with external sensors and the AutoRunUI application.
 
 ## Before Running
@@ -60,6 +62,12 @@ Example:
 "LawicelCANUSB": "LW7662TD"
 ```
 
+### LAWICEL CANUSB DLL
+
+`canusbdrv.dll` is not included in this release due to licensing restrictions. If AutoRunCLI requires this DLL, download the official CANUSB DLL driver package from the [LAWICEL CANUSB support page](https://www.canusb.com/support/canusb-support/) and place the **32-bit `canusbdrv.dll`** in the same folder as `AutoRunCLI.exe`.
+
+AutoRunCLI uses the 32-bit DLL regardless of whether Windows is 32-bit or 64-bit. See the official support page for installation details.
+
 ## AutoRunUI Configuration
 
 Open `config.json` and configure the `UI` section.
@@ -90,6 +98,7 @@ Before starting AutoRunCLI, verify the following:
 - [ ] Lawicel CAN-USB adapter is connected and recognized by Windows.
 - [ ] Correct COM port numbers are configured in `AutoRunConfig.json`.
 - [ ] Correct CAN-USB adapter name is configured in `AutoRunConfig.json`.
+- [ ] If required, the appropriate `canusbdrv.dll` downloaded from the official LAWICEL page is in the same folder as `AutoRunCLI.exe`.
 - [ ] Windows PC is connected to the network.
 - [ ] IPv4 address of the Windows PC is available for AutoRunUI configuration.
 - [ ] Android tablet is connected to the same local network as the Windows PC.
